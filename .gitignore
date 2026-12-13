@@ -1,0 +1,11 @@
+# Keep profiles, models, reports and virtual environments local.
+*
+!/.gitignore
+!/README*.md
+!/requirements.txt
+!/hybridvision/
+!/hybridvision/*.py
+!/Run.bat
+!/Setup.bat
+!/install.py
+!/LICENSE
