@@ -2,7 +2,16 @@
 
 HybridVision is a desktop camera security prototype that combines face matching, liveness checks and multi-frame analysis. It runs locally with Python and OpenCV and supports one enrolled profile. Use a standard webcam or a recorded video to compare results.
 
-## Setup
+## Quick start on Windows
+
+1. Install [64-bit Python 3.14](https://www.python.org/downloads/windows/) with Tkinter and enable **Add Python to PATH**.
+2. Download the repository ZIP and extract it completely.
+3. Double-click **Run.bat** in the folder containing this README. The first launch needs internet access to install dependencies and download three models. Keep the window open until Enrollment appears.
+4. Use **Run.bat** again for offline launches. Keep the extracted folder in place.
+
+To install without starting the app, open **Setup.bat**. Both launchers use a local virtual environment. The installer checks model SHA-256 hashes and downloads missing or mismatched files. Existing profiles are preserved.
+
+## Manual setup (optional)
 
 Use 64-bit Python 3.14 with Tkinter on Windows. From the repository root, run:
 
